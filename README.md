@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/meta-layer-kit"><img src="banner.png" width="100%" alt="meta-layer-kit — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/meta-layer-kit@main/repo-muse.svg" width="100%" alt="Муза meta-layer-kit: мастерская КУЗНЯ ПОЛИМАТ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 26 | 6 | 51 | 2026-11-30 | 1 |
+| 26 | 6 | 52 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# meta-layer-kit
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/meta-layer-kit"><img src="banner.png" width="100%" alt="meta-layer-kit — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # meta-layer-kit
 
